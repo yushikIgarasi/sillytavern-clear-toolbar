@@ -1,7 +1,7 @@
 {
   "display_name": "Понятная верхняя панель",
   "loading_order": 100,
-  "version": "0.28.0",
+  "version": "1.0.0",
   "minimum_client_version": "1.19.1",
   "js": "index.js",
   "css": "style.css"
